@@ -1,0 +1,20 @@
+SLJX Container Format Specification
+Copyright 2026 signal2void
+
+This product includes documentation developed by signal2void
+(https://github.com/signal2void/sljx).
+
+The SLJX format builds on the following third-party specifications and
+technologies. They are referenced, not redistributed, and remain the property
+of their respective owners:
+
+  - JPEG XL, ISO/IEC 18181, and its reference implementation libjxl
+    (https://github.com/libjxl/libjxl).
+  - zlib compressed data format, RFC 1950.
+  - BLAKE2, RFC 7693.
+  - PNG, ISO/IEC 15948.
+  - sRGB, IEC 61966-2-1.
+
+All product and format names mentioned are trademarks or names of their
+respective owners. Their use here is descriptive only and does not imply
+endorsement by, or affiliation with, any of them.
